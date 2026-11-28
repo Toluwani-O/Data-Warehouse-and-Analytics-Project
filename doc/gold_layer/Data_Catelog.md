@@ -95,7 +95,7 @@ gold.fact_sales.product_key
     → gold.dim_products.product_key
 ```
 
-### Data Model Structure
+### [Data Model Structure](https://drive.google.com/file/d/1McxiKjMbQvzicHNWZ2X7B4S2FweHArdJ/view?usp=sharing)
 
 ```text
              gold.dim_customers
