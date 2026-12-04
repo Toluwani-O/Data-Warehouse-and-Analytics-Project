@@ -6,9 +6,8 @@ Building Reliable Data Pipelines, Structured Data Models, and Business-Ready Ins
 3. Project Architecture
 4. Project Workflow and Implementation
 5. Technology Stack and Tools
-6. Business Questions and Analytical Focus
-7. About Me
-8. Let's Connect
+6. About Me
+7. Let's Connect
 
     
 ### 📌 Project Overview
@@ -17,9 +16,9 @@ This project demonstrates the design and development of an end-to-end data wareh
 
 The objective is to build a scalable analytical data solution that reflects how organizations collect, process, store, and analyze data to support business operations and strategic decision-making.
 
-Working across the data lifecycle, I explore data extraction, transformation, loading (ETL/ELT), data cleaning, data integration, relational data modeling, warehouse architecture, data quality management, and analytical reporting.
+Working across the data lifecycle, I explore data extraction, transformation, loading (ETL/ELT), data cleaning, data integration, relational data modeling, warehouse architecture, and data quality management.
 
-The project brings together SQL and Power BI to establish a structured data environment where raw data can be transformed into meaningful business intelligence.
+The project brings together SQL to establish a structured data environment where raw data can be transformed into meaningful business intelligence.
 
 Rather than treating data analysis as an isolated activity, this project focuses on the underlying processes that make accurate, consistent, and trustworthy reporting possible.
 
@@ -38,8 +37,7 @@ The specific objectives include:
 5. Relational Data Modeling: Design fact and dimension tables using appropriate keys and relationships.
 6. Data Transformation: Apply SQL to standardize, enrich, aggregate, and prepare datasets for analysis.
 7. Data Validation: Implement quality checks to improve data accuracy, consistency, and reliability.
-8. Business Intelligence: Develop analytical queries and Power BI dashboards to monitor performance and identify trends.
-9. Insight Generation: Translate analytical findings into actionable recommendations that support business decisions.
+
 
 ### 🏗️ [Project Architecture](https://drive.google.com/file/d/1DEA9b-f_BBA1jcuXE2oXcO00jAHs7t4y/view?usp=sharing) 
 
@@ -132,9 +130,7 @@ SOURCE FILES (CSV / EXCEL)
           |
           ▼
     SQL ANALYTICS
-          |
-          ▼
-   POWER BI DASHBOARD
+        
 ```
 
 #### 5. Data Quality & Validation
@@ -169,11 +165,6 @@ The objective is to move beyond simply retrieving records and use SQL to answer 
 
 Skills demonstrated: Advanced SQL, analytical querying, business metrics, trend analysis, and critical thinking.
 
-#### 8. Power BI Dashboard Development
-
-Power BI serves as the business intelligence layer, translating structured warehouse data into interactive reports and dashboards.
-
-Skills demonstrated: Power BI, DAX, data modeling, dashboard development, data storytelling, and business intelligence reporting.
 
 ### 🛠️ Technology Stack and Tools
 
@@ -186,36 +177,8 @@ The following tools and technologies are relevant for the implementation of this
 - Data Warehousing	SQL-based warehouse	Structured analytical storage
 - Data Modeling	Star Schema - Using draw.io
 - ETL/ELT	SQL, 	Data pipeline development
-- Business Intelligence	Power BI	Interactive reporting and Data Visualization
-- Calculations	DAX	Measures and KPIs
 - Notion
 - Version Control	Git, GitHub	Version management and documentation
-
-
-
-### 📊 Business Questions and Analytical Focus
-The analytical layer is designed to answer practical business questions rather than produce charts.
-
-1. Revenue and Financial Performance
-- What is the overall revenue and profit generated?
-- Which products or categories contribute most to revenue?
-- How does performance change over time?
-- Which areas are experiencing declining profitability?
-2. Customer Analysis
-- Who are the highest-value customers?
-- Which customer segments generate the most revenue?
-- How does customer purchasing behavior change over time?
-- Which customers demonstrate repeat purchasing patterns?
-3. Product Performance
-- Which products generate the highest sales?
-- Which products contribute most to profitability?
-- Are there underperforming product categories?
-- How does product performance vary across locations?
-4. Operational Analysis
-- How efficiently are orders being processed?
-- Are there noticeable changes in operational performance?
-- Which areas require operational improvement?
-- Are there patterns in order volumes over time?
 
 
 ### 👨‍💻 About Me
